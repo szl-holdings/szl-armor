@@ -1,0 +1,66 @@
+{
+  "module": "szl_armor",
+  "version": "0.1.0",
+  "timestamp_utc": "2026-12-08T02:27:09Z",
+  "zero_rng": true,
+  "free_parameters": 0,
+  "proofs": {
+    "P1_v4_group_closure": true,
+    "P2_v4_mask_semantics": true,
+    "P3_duplex_rc_closure": true,
+    "P4_automaton_live": true,
+    "P5_golay_perfect_syndrome_bijection": true,
+    "P6_golay_t3_correction": true,
+    "P7_index_codec_bijection": true,
+    "P8_capacity_ge_1bit_per_nt": true,
+    "P9_mode_archive_roundtrip_duplex_safe": true,
+    "P10_mode_archive_detects_substitution": true,
+    "P11_mode_armor_roundtrip_and_detection": true,
+    "P12_determinism": true,
+    "P13_zero_rng_source": true
+  },
+  "passed": "13/13",
+  "all_pass": true,
+  "demo_mode_archive": {
+    "L": 958,
+    "W": 64,
+    "telemetry": {
+      "length": 958,
+      "A": 299,
+      "C": 156,
+      "G": 201,
+      "T": 302,
+      "gc_pct": 37.27,
+      "pr2_abs_dev": 48,
+      "cpg_watson": 0,
+      "cpg_crick": 0,
+      "apobec3_watson": 0,
+      "apobec3_crick": 0,
+      "maxrun_watson": 2,
+      "maxrun_crick": 2,
+      "seq_sha256": "163bee8802bfa59a9dbf98bfad4269cdd70dd31fd6f47935832c33f4278ab3bb"
+    }
+  },
+  "demo_mode_armor": {
+    "Lb": 15,
+    "W": 64,
+    "total_len": 960,
+    "telemetry": {
+      "length": 15,
+      "A": 6,
+      "C": 5,
+      "G": 1,
+      "T": 3,
+      "gc_pct": 40.0,
+      "pr2_abs_dev": 7,
+      "cpg_watson": 0,
+      "cpg_crick": 0,
+      "apobec3_watson": 0,
+      "apobec3_crick": 0,
+      "maxrun_watson": 2,
+      "maxrun_crick": 2,
+      "seq_sha256": "0d43314166a9ae714b96f817340f2a8ded5a43ac303e2c810764de7bdd395b1a"
+    }
+  },
+  "self_sha256": "b0375a92318a139f7aba90e716009cf400cbf95793722a057978c071f11e70e3"
+}
