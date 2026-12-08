@@ -1,0 +1,37 @@
+[
+ {
+  "cmd": "git init",
+  "rc": 0,
+  "out": "Initialized empty Git repository in C:/SZL/szl-armor-push/.git/\n"
+ },
+ {
+  "cmd": "git checkout -b main",
+  "rc": 0,
+  "out": "Switched to a new branch 'main'\n"
+ },
+ {
+  "cmd": "git config user.name \"szl-estate\"",
+  "rc": 0,
+  "out": ""
+ },
+ {
+  "cmd": "git config user.email \"szl-estate@users.noreply.github.com\"",
+  "rc": 0,
+  "out": ""
+ },
+ {
+  "cmd": "git add -A",
+  "rc": 0,
+  "out": "warning: in the working copy of '.github/workflows/ci.yml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'LICENSE', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'NOTICE.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'README.md', LF will be replaced by CRLF the next"
+ },
+ {
+  "cmd": "git commit -m \"szl-armor v0.1.0: duplex-safe DNA archive codec, 13/13 ",
+  "rc": 0,
+  "out": "[main (root-commit) 6c94be3] szl-armor v0.1.0: duplex-safe DNA archive codec, 13/13 zero-RNG proofs\n 6 files changed, 794 insertions(+)\n create mode 100644 .github/workflows/ci.yml\n create mode 100644 LICENSE\n create mode 100644 NOTICE.md\n create mode 100644 README.md\n create mode 100644 receipts/szl_armor_v010_selftest_receipt.json\n create mode 100644 szl_armor.py\n"
+ },
+ {
+  "cmd": "gh repo create szl-holdings/szl-armor --public --source . --remote ori",
+  "rc": 0,
+  "out": "https://github.com/szl-holdings/szl-armor\nbranch 'main' set up to track 'origin/main'.\nTo https://github.com/szl-holdings/szl-armor.git\n * [new branch]      HEAD -> main\n"
+ }
+]

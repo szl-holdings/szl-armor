@@ -1,0 +1,5 @@
+{
+ "log_rc": 0,
+ "log": "failed to get run log: log not found\r\n\r\n",
+ "api": "{\"id\":47971045568,\"name\":\"zero-rng-self-test\",\"node_id\":\"WFR_kwLOWK7dPs8AAAALK0wQwA\",\"head_branch\":\"main\",\"head_sha\":\"6c94be359abaa4cf2faa76e1070575f543ba5a3e\",\"path\":\".github/workflows/ci.yml\",\"display_title\":\"szl-armor v0.1.0: duplex-safe DNA archive codec, 13/13 zero-RNG proofs\",\"run_number\":1,\"event\":\"push\",\"status\":\"completed\",\"conclusion\":\"startup_failure\",\"workflow_id\":444948974,\"check_suite_id\":129689525830,\"check_suite_node_id\":\"CS_kwDOWK7dPs8AAAAeMhkeRg\",\"url\":\"https://api.github.com/repos/szl-holdings/szl-armor/actions/runs/47971045568\",\"html_url\":\"https://github.com/szl-holdings/szl-armor/actions/runs/47971045568\",\"pull_requests\":[],\"created_at\":\"2026-12-08T02:28:09Z\",\"updated_at\":\"2026-12-08T02:28:09Z\",\"actor\":{\"login\":\"stephenlutar2-hash\",\"id\":270976497,\"node_id\":\"U_kgDOECbF8"
+}
