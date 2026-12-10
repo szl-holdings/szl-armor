@@ -1,0 +1,43 @@
+{
+ "schema": "szl.armor.deterministic_nulls.v1",
+ "utc": "2026-12-09T23:47:35Z",
+ "module_sha256": "5b5609a73094932b188f6cc96f917f7f5755ac3dda7d7bd55c725b1ea0e611b3",
+ "checks": [
+  {
+   "check": "N1_pair_universe",
+   "verdict": "PASS",
+   "detail": "pair_ok must reject CG and GC exactly; violations=[]"
+  },
+  {
+   "check": "N2_tri_universe_exhaustive_256",
+   "verdict": "PASS",
+   "detail": "tri_ok matches the a-priori banned sets over all 256 trinucleotides; violations=[]"
+  },
+  {
+   "check": "N3_v4_group_closure_xor",
+   "verdict": "PASS",
+   "detail": "mask-XOR composition reproduces the V4 multiplication table on all 16 pairs"
+  },
+  {
+   "check": "N4_rc_is_mask2_identity",
+   "verdict": "PASS",
+   "detail": "complement map equals the V4 R-action on all 4 nucleotides"
+  },
+  {
+   "check": "N5_unranking_bijection_exhaustive_L3_6",
+   "verdict": "PASS",
+   "detail": "encode/decode roundtrip exact for every index at L=3..6; violations=[]"
+  },
+  {
+   "check": "N6_duplex_safety_all_walks_L3_6",
+   "verdict": "PASS",
+   "detail": "CpG=0, APOBEC3=0, MaxRun<=2 on Watson AND Crick for every valid walk at L=3..6; violations=[]"
+  },
+  {
+   "check": "N7_count_recomputation_deterministic",
+   "verdict": "PASS",
+   "detail": "independent WalkCounter recomputation yields identical exact walk totals for L=2..13"
+  }
+ ],
+ "overall": "PASS"
+}
