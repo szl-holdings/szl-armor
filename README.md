@@ -8,6 +8,10 @@ python3 szl_armor.py --self-test   # 13/13 PASS, seals receipts/szl_armor_v*_sel
 python3 szl_armor.py --demo        # FASTA + forensic telemetry
 ```
 
+## Scope and data boundary
+
+SARS-CoV-2 forensic-genomics claims are out of scope and are neither reproduced nor endorsed. Non-clinical status, acceptance of patient data or PHI, and synthetic-only status are UNKNOWN.
+
 ## Lineage and attribution
 
 This repository is the product of an independent deep study of, and clean-room
@@ -92,6 +96,14 @@ variable-to-variable length coding. The constraint set used here (CpG,
 APOBEC3 context, homopolymer runs, duplex safety) follows the same
 biochemical-error-model reasoning that underpins that literature, sharpened by
 the source project's duplex (both-strand) formulation.
+
+## What this is NOT
+
+- It is not a substitution corrector: substitutions are detected through loud walk, syndrome, or CRC failure, and in-sequence substitution correction is future work.
+- It does not handle indels: indels are out of scope, break framing, and fail loudly.
+- It does not enforce PR2 parity; PR2 parity is reported as telemetry only.
+- Its Golay protection is limited to the bit domain per codeword and does not localize sequence substitutions in this architecture.
+- It does not independently verify the source project's 56-proof suite or CI badge; the suite was not run here.
 
 ## License
 
