@@ -4,7 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "szl-armor"
-version = "0.1.0"
+version = "0.1.1"
+readme = "README.md"
 description = "Duplex-safe DNA archive codec (CpG=0, APOBEC3=0, MaxRun<=2 both strands; Golay[23])"
 requires-python = ">=3.10"
 license = {text = "Proprietary - SZL Holdings"}

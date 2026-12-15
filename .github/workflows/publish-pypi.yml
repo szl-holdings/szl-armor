@@ -9,7 +9,7 @@ name: publish to PyPI
 #      Publishing (OIDC). No API token exists anywhere in this estate.
 #
 # Owner-side registration (once per package, on pypi.org):
-#   Publisher: GitHub  Owner: szl-holdings  Repository: szl-portal
+#   Publisher: GitHub  Owner: szl-holdings  Repository: szl-armor
 #   Workflow: publish-pypi.yml  Environment: pypi
 #   For a package that does not exist yet, register it as a PENDING publisher
 #   at the organization level so the project is owned by the org on creation.
@@ -107,7 +107,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: pypi
-      url: https://pypi.org/project/szlholdings/${{ needs.build.outputs.version }}/
+      url: https://pypi.org/project/szl-armor/${{ needs.build.outputs.version }}/
     permissions:
       id-token: write   # OIDC token for PyPI Trusted Publishing — the only credential
       contents: read
